@@ -15,7 +15,7 @@ const api = axios.create({
 
 // Função para Consultar com token
 
-// url: baseURL + '/postagens'(endpoint do Cadastro.tsx), setDados: função para atualizar o estado com os dados retornados, 
+// url: baseURL + '/categorias'(endpoint da Categorias.tsx), setDados: função para atualizar o estado com os dados retornados, 
 // header: objeto contendo o token de autenticação
 export const buscar = async (url: string, setDados: Function) => {
   const resposta = await api.get(url);//A palavra await garante que a execução espere a resposta da API antes de continuar.
@@ -28,7 +28,7 @@ export const buscar = async (url: string, setDados: Function) => {
 
 // Função para Cadastrar com token
 
-// url: baseURL + '/postagens'(endpoint do Cadastro.tsx), dados: objeto contendo os dados a serem cadastrados,
+// url: baseURL + '/categorias'(endpoint da Categorias.tsx), dados: objeto contendo os dados a serem cadastrados,
 // setDados: função para atualizar o estado com os dados retornados, header: objeto contendo o token de autenticação
 export const cadastrar = async (url: string, dados: Object, setDados: Function) => {
   const resposta = await api.post(url, dados);//A palavra await garante que a execução espere a resposta da API antes de continuar.
@@ -41,7 +41,7 @@ export const cadastrar = async (url: string, dados: Object, setDados: Function) 
 
 // Função para Atualizar com token
 
-// url: baseURL + '/postagens/{id}'(endpoint do Cadastro.tsx), dados: objeto contendo os dados a serem atualizados,
+// url: baseURL + '/categorias/{id}'(endpoint da Categorias.tsx), dados: objeto contendo os dados a serem atualizados,
 // setDados: função para atualizar o estado com os dados retornados, header: objeto contendo o token de autenticação
 export const atualizar = async (url: string, dados: Object, setDados: Function) => {
   const resposta = await api.put(url, dados);//A palavra await garante que a execução espere a resposta da API antes de continuar.
@@ -53,9 +53,9 @@ export const atualizar = async (url: string, dados: Object, setDados: Function) 
   //  permitindo que a aplicação exiba as informações do item atualizado.
 }
 
-// Função para Deletar com token
 
-// url: baseURL + '/categorias/{id}'(endpoint do Cadastro.tsx), header: objeto contendo o token de autenticação
+
+// url: baseURL + '/categorias/{id}'(endpoint da Categorias.tsx), header: objeto contendo o token de autenticação
 export const deletar = async (url: string) => {
   await api.delete(url);//A palavra await garante que a execução espere a resposta da API antes de continuar.
   // Faz uma requisição DELETE utilizando a instância api do Axios e o método delete para enviar a requisição de exclusão para a API, 
