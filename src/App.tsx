@@ -3,7 +3,10 @@ import Footer from "./components/footer/Footer"
 import Navbar from "./components/navbar/Navbar"
 import Home from "./pages/Home"
 import Produtos from "./pages/Produtos"
-import Categorias from "./pages/Categorias"
+import FormCategoria from "./components/categoria/formcategoria/FormCategoria"
+import ListaCategorias from "./components/categoria/listacategoria/ListaCategoria"
+import DeletarCategoria from "./components/categoria/deletarcategoria/DeletarCategoria"
+
 
 
 
@@ -23,9 +26,10 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/home" element={<Home />} />
             <Route path="/produtos" element={<Produtos />} />
-            <Route path="/categorias" element={<Categorias />} />
-          
-          
+            <Route path="/categorias" element={<ListaCategorias />} />
+            <Route path="/cadastrarcategoria" element={<FormCategoria />} />
+            	<Route path="/editarcategoria/:id" element={<FormCategoria />} />
+							<Route path="/deletarcategoria/:id" element={<DeletarCategoria />} />
 
           </Routes>
         </div>

@@ -25,7 +25,9 @@ function Navbar() {
 
                         <Link to='/produtos' className='hover:underline'>Produtos</Link>
                         <Link to='/categorias' className='hover:underline'>Categorias</Link>
-                     
+                        <Link to='/cadastrarcategoria' className='hover:underline'>Cadastrar Categoria</Link>
+
+
 
                         <Link to="/account" className="text-2xl font-bold">
                             <img src={account} alt="Account" className="w-8 inline-block mr-2" />
