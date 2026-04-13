@@ -3,6 +3,7 @@ import Footer from "./components/footer/Footer"
 import Navbar from "./components/navbar/Navbar"
 import Home from "./pages/Home"
 import Produtos from "./pages/Produtos"
+import Categorias from "./pages/Categorias"
 
 
 
@@ -21,6 +22,10 @@ function App() {
 
             <Route path="/" element={<Home />} />
             <Route path="/home" element={<Home />} />
+            <Route path="/produtos" element={<Produtos />} />
+            <Route path="/categorias" element={<Categorias />} />
+          
+          
 
           </Routes>
         </div>
